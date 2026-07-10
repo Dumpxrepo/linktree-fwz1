@@ -27,7 +27,7 @@ Berikut adalah beberapa tampilan antarmuka dari aplikasi `linktree-fwz`:
 ![Dashboard Basic Info](https://i.ibb.co.com/Ps7rvJhQ/linktree-dash-profil-ss.png)
 
 ### Dashboard - Bagian Penyimpanan (Storage)
-![Dashboard Storage](https://i.ibb.co.com/Ps7rvJhQ/linktree-dash-profil-ss.png)
+![Dashboard Storage](https://i.ibb.co.com/602MNtf9/linktree-dash-storage-ss.png)
 
 ### Halaman Login
 ![Halaman Login](https://i.ibb.co.com/KzSXS9YQ/linktree-login-ss.jpg)
@@ -66,7 +66,7 @@ Berikut adalah beberapa tampilan antarmuka dari aplikasi `linktree-fwz`:
   - **SEO Fallback HTML:** Menambahkan konten fallback statis ramah SEO di dalam `<div id="root">` agar crawler non-JS dapat mengindeks konten profil Fawzi tanpa hambatan.
 - **Dukungan Containerization (Docker Support):**
   - Dilengkapi dengan Dockerfile multi-stage dan `docker-compose.yml` untuk mensimulasikan seluruh ekosistem Cloudflare (Vite + Wrangler dev emulator) dalam satu container terisolasi secara lokal.
-- **Pengaturan URL Dinamis (Slug Customizer):** Ubah slug halaman login (default: `/lusiapa69`) dan dashboard (default: `/trashxless69`) secara dinamis langsung dari antarmuka admin demi menyembunyikan pintu masuk dashboard Anda.
+- **Pengaturan URL Dinamis (Slug Customizer):** Ubah slug halaman login (default: `/login`) dan dashboard (default: `/dashboard`) secara dinamis langsung dari antarmuka admin demi menyembunyikan pintu masuk dashboard Anda.
 - **Manajer Penyimpanan Terintegrasi (Drive Ranti Storage):**
   - Hubungkan dashboard Anda ke **Ranti Storage** (`https://ranti-storage.pages.dev/`) untuk menyimpan dokumen atau file penting.
   - Mendukung struktur folder bertingkat (Folder Induk & Sub-folder) dengan opsi proteksi kata sandi folder independen.
